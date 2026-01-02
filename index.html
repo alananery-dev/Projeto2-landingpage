@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Sentir | Psicologia e Bem-Estar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <link rel="shortcut icon" href="img/3.png" type="image/x-icon">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <a href="index.html#home">
+              <img src="img/2.png" alt="Logotipo Clínica Sentir">
+            </a>
+        </div>
+        <div class="mobile-menu-icon" onclick="toggleMenu()">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+    </div>
+
+    <nav class="nav-menu">
+        <ul>
+            <li><a href="#home" onclick="toggleMenu()">Home</a></li>
+            <li><a href="#vantagens" onclick="toggleMenu()">Diferenciais</a></li>
+            <li><a href="#sobre" onclick="toggleMenu()">Sobre</a></li>
+            <li><a href="#depoimentos" onclick="toggleMenu()">Depoimentos</a></li>
+            <li><a href="contato.html" class="btn-contato">Agendar</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Cuidado Especializado para o seu Equilíbrio Emocional.</h1>
+                <p>Psicoterapia Individual e Casal com foco em autoconhecimento e saúde mental.</p>
+                <a href="contato.html" class="btn-cta">Agendar Sessão de Acolhimento</a>
+            </div>
+        </section>
+
+        <section id="vantagens" class="vantagens">
+            <h2>Como funciona o processo?</h2>
+            <div class="grid-vantagens">
+                <article class="card-vantagem">
+                    <i class="icon-digital"></i> <h3>Terapia Online</h3>
+                    <p>Sessões por vídeo com total sigilo e no conforto da sua casa.</p>
+                </article>
+
+                <article class="card-vantagem">
+                    <h3>Ambiente Seguro</h3>
+                    <p>Escuta ética e acolhedora, sem julgamentos, focada na sua dor.</p>
+                </article>
+
+                <article class="card-vantagem">
+                    <h3>Foco no Bem-Estar</h3>
+                    <p>Ferramentas práticas para lidar com ansiedade, estresse e traumas.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <div class="sobre-content">
+                <div class="texto">
+                    <h2>Sobre a Clínica</h2>
+                    <p>"Fundada pelos psicólogos Dr. Ricardo Martins e Dra. Helena Valente, com atendimento clínico especializado, a Clínica Sentir une a ciência da psicologia clínica ao acolhimento humano necessário para a transformação pessoal.
+
+Nossa missão é proporcionar um espaço de fala seguro através de um acompanhamento personalizado, onde cada história é tratada com profundo respeito e ética. Acreditamos que investir na sua saúde mental é o primeiro passo para uma vida plena."</p>
+                </div>
+                <div class="imagem">
+                    <img src="img/francesco-liotti-3HP6_D9hxFY-unsplash (1).jpg" alt="Psicólogos Ricardo e Helena em consultório">
+                </div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="depoimentos">
+            <h2>Relatos de quem iniciou essa jornada</h2>
+            <div class="grid-depoimentos">
+                <blockquote class="card-depoimento">
+                    <p>"O acompanhamento com o Dr. Ricardo foi um divisor de águas na minha vida pessoal e profissional."</p>
+                    <cite>— Roberto Almeida, Gerente Comercial</cite>
+                </blockquote>
+
+                <blockquote class="card-depoimento">
+                    <p>"Aprendi a lidar com minha ansiedade de uma forma que nunca achei possível. Me sinto muito mais leve hoje."</p>
+                    <cite>— Cláudia Souza, Professora</cite>
+                </blockquote>
+
+                <blockquote class="card-depoimento">
+                    <p>"A Dra. Helena é extremamente sensível e profissional. O processo terapêutico mudou minha visão de mundo."</p>
+                    <cite>— Marcos Ferreira, Designer.</cite>
+                </blockquote>
+                </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/5511999999999?text=Olá,%20gostaria%20de%20agendar%20uma%20sessão." class="whatsapp-float" target="_blank">
+    <span class="wa-icon">
+        <svg viewBox="0 0 32 32" fill="white" width="30" height="30"><path d="M16 0C7.163 0 0 7.163 0 16c0 2.825.736 5.48 2.022 7.788L0 32l8.44-2.185A15.908 15.908 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333c-2.503 0-4.85-.646-6.892-1.77l-.494-.271-5.118 1.325 1.35-4.942-.298-.475a13.257 13.257 0 0 1-2.001-7.199c0-7.353 5.98-13.333 13.333-13.333 7.353 0 13.333 5.98 13.333 13.333S23.353 29.333 16 29.333z"/></svg>
+    </span>
+    <span class="wa-text">Falar com Psicólogo</span>
+    </a>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-column branding">
+                <img src="img/2.png" alt="Logo" class="footer-logo">
+                <p>Excelência e dedicação em cada detalhe. Nosso compromisso é com o seu bem-estar e segurança.</p>
+            </div>
+
+            <div class="footer-column links">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#vantagens">Diferenciais</a></li>
+                    <li><a href="contato.html">Agendar Consulta</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact">
+                <h4>Onde Estamos</h4>
+                <div class="address-item">
+                    <span class="icon">📍</span>
+                    <p>Edifício Corporate Platinum<br>
+                    Av. Paulista, 1000 | 12º Andar<br>
+                    Bela Vista, São Paulo - SP</p>
+                </div>
+                <div class="address-item">
+                    <span class="icon">📞</span>
+                    <p>(11) 99999-9999</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Clínica Sentir. Todos os direitos reservados. | CNPJ: 00.000.000/0001-00</p>
+        </div>
+    </footer>
+</body>
+</html>
